@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Pin field hero</title>
+    <meta name="claude:search" content="An interactive 3D landing page hero built with Three.js. A field of thousands of marigold pins rises under the cursor or finger to show magenta sides, then settles back; a button or click sends a wave across it. Resembles a pin art toy or pinscreen." />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6b51e" />
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <section class="hero" id="hero">
+      <canvas id="scene" aria-hidden="true"></canvas>
+      <header>
+        <a class="brand" href="#hero">Your brand</a>
+      </header>
+      <div class="copy">
+        <h1>Make an impression</h1>
+        <p>Move across the pins and they rise to meet you, then slowly forget you were there.</p>
+        <div class="actions">
+          <a class="button" href="#hero">Get started</a>
+          <button class="button quiet" id="wave" type="button">Send a wave</button>
+        </div>
+      </div>
+    </section>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
